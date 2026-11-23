@@ -366,7 +366,7 @@ object Styles extends StyleSheet.Inline {
     val generalIsSide = style(
       border(^.dashed, 1 px),
       minHeight(1.59 em),
-      flexBasis := "0",
+      flexBasis.`0`,
       flexGrow(1))
 
     val generalIsMiddle = style(
